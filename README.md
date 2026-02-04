@@ -130,6 +130,6 @@ Check listener and target group health
 **Fancy HTML for Ngnix to check output**
 ```
 cd /usr/share/nginx/html
-sudo git clone git@github.com:aniljadhavmca/SSL-Using-Let-s-Encrypt-on-EC2-.git
+sudo git clone git@github.com:aniljadhavmca/SSL-Using-Let-s-Encrypt-on-EC2.git
 Amazon Linux 2 / 2023: /usr/share/nginx/html
 ```
