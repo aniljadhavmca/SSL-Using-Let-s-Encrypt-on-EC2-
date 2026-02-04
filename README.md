@@ -56,6 +56,10 @@ sudo dnf install -y python3-certbot-nginx
 - Click Import a certificate
 
  ### Map Files to ACM Fields
+
+- *IMPORTANT NOTE* - 
+|| *Change your domain in the command* ||
+ 
 Certificate body: ```sudo cat /etc/letsencrypt/live/aniljadhav.co.in/cert.pem```
 
 Certificate private key: ```sudo cat /etc/letsencrypt/live/aniljadhav.co.in/privkey.pem```
