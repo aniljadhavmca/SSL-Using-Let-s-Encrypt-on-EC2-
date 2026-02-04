@@ -123,13 +123,14 @@ Check listener and target group health
 ```- Let’s Encrypt → EC2 (Certbot)
 - SSL files → Imported into ACM
 - ACM → Attached to Load Balancer
-
 - LoadBalancer → Handles HTTPS securely
 ```
 
-**Fancy HTML for Ngnix to check output**
+**Use this Fancy HTML for Ngnix to check output**
 ```
 cd /usr/share/nginx/html
+
 sudo git clone git@github.com:aniljadhavmca/SSL-Using-Let-s-Encrypt-on-EC2.git
+
 Amazon Linux 2 / 2023: /usr/share/nginx/html
 ```
