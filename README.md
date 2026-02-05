@@ -64,11 +64,11 @@ sudo dnf install -y python3-certbot-nginx
 - *IMPORTANT NOTE* - 
 || *Change your domain in the command* ||
  
-Certificate body: ```sudo cat /etc/letsencrypt/live/aniljadhav.co.in/cert.pem```
+Certificate body: ```bash sudo cat /etc/letsencrypt/live/aniljadhav.co.in/cert.pem```
 
-Certificate private key: ```sudo cat /etc/letsencrypt/live/aniljadhav.co.in/privkey.pem```
+Certificate private key: ```bash sudo cat /etc/letsencrypt/live/aniljadhav.co.in/privkey.pem```
 
-Certificate chain (optional):```sudo cat /etc/letsencrypt/live/aniljadhav.co.in/chain.pem```
+Certificate chain (optional):```bash sudo cat /etc/letsencrypt/live/aniljadhav.co.in/chain.pem```
 
 ----
  ### Very Important
