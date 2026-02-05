@@ -26,7 +26,7 @@ This step uses **Certbot** on your Nginx EC2 instance to generate SSL certificat
 ### Commands (Run on EC2)
 
 ``` bash
-Please change your domain name while executing the commands, ( aniljadhav.co.in -> <your-domain.com>)
+Please change your domain name while executing the commands, ( aniljadhav.co.in to <your-domain.com>)
 ```
 
 #### Install Certbot Nginx Plugin
