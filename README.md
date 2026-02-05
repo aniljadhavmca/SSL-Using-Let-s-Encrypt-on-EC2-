@@ -25,6 +25,10 @@ This step uses **Certbot** on your Nginx EC2 instance to generate SSL certificat
 
 ### Commands (Run on EC2)
 
+``` bash
+Please change your domain name while executing the commands, ( aniljadhav.co.in -> <your-domain.com>)
+```
+
 #### Install Certbot Nginx Plugin
 ```bash
 sudo dnf install -y python3-certbot-nginx
